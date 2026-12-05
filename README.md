@@ -28,7 +28,7 @@ page (index.html, src/main.ts)          service worker (public/sw.js)
 
 ## Run it yourself
 
-Requirements: Node 20.19+ or 22.12+ (required by Vite 8), outbound network access to PyPI and `cdn.jsdelivr.net` during initial setup/asset generation, and a Chromium/Firefox/Safari browser with service worker support.
+Requirements: Node `^20.19.0 || >=22.12.0` (required by Vite 8), outbound network access to `registry.npmjs.org`, `pypi.org`, `files.pythonhosted.org`, and `cdn.jsdelivr.net` during initial setup/asset generation, and a Chromium/Firefox/Safari browser with service worker support.
 
 ```bash
 git clone https://github.com/COG-GTM/airflow-wasm.git
