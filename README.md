@@ -28,7 +28,7 @@ page (index.html, src/main.ts)          service worker (public/sw.js)
 
 ## Run it yourself
 
-Requirements: Node `^20.19.0 || >=22.12.0` (required by Vite 8), outbound network access (`github.com` to clone, `registry.npmjs.org` for `npm install`, `pypi.org` and `files.pythonhosted.org` for first-time wheel resolution, and `cdn.jsdelivr.net` on every `npm install` / `npm run dev` / `npm run build` / `npm run assets`), and a Chromium/Firefox/Safari browser with service worker support.
+Requirements: Node `^20.19.0 || >=22.12.0` (required by Vite 8), outbound network access (`github.com` to clone, `registry.npmjs.org` for `npm install`, `pypi.org` and `files.pythonhosted.org` for wheel resolution, and `cdn.jsdelivr.net` on every `npm install` / `npm run dev` / `npm run build` / `npm run assets`), and a Chromium/Firefox/Safari browser with service worker support.
 
 ```bash
 git clone https://github.com/COG-GTM/airflow-wasm.git
